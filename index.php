@@ -492,139 +492,308 @@
             margin-top: 20px;
         }
 
-        /* Template 2: Trending Courses Highlight */
-        #courses .section-title {
-            margin-bottom: 24px;
+        /* Template 2: Career Track Programs Showcase Carousel */
+        .courses-showcase-wrap {
+            background: #f4f7f9;
+            border: 1px solid #e2e8f0;
+            border-radius: 28px;
+            padding: 48px 34px 42px;
+            max-width: 1320px;
+            margin: 0 auto;
+            position: relative;
         }
 
-        .trending-eyebrow-wrap {
-            text-align: center;
-            margin-bottom: 26px;
-        }
-
-        .trending-eyebrow {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            padding: 7px 18px;
-            border-radius: 999px;
-            background: linear-gradient(90deg, #fff7ed 0%, #ecfdf5 100%);
-            border: 1px solid #bbf7d0;
-            color: var(--dark-bg);
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.06em;
-            text-transform: uppercase;
-        }
-
-        .trending-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 30px;
-            margin-bottom: 40px;
-        }
-
-        .course-card.trending-card {
-            border: 2px solid var(--primary-green);
-            box-shadow: 0 14px 34px rgba(0, 200, 83, 0.14);
-            text-align: left;
-            padding: 36px 32px 28px;
-            overflow: hidden;
-        }
-
-        .course-card.trending-card::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            height: 14px;
-            background: linear-gradient(180deg, rgba(0, 200, 83, 0.2), rgba(0, 200, 83, 0.02));
-        }
-
-        .course-card.trending-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 24px 48px rgba(0, 200, 83, 0.2);
-        }
-
-        .trending-badge {
-            position: absolute;
-            top: 22px;
-            right: 24px;
-            padding: 5px 12px;
-            border-radius: 999px;
-            background: linear-gradient(90deg, #fff7ed 0%, #ecfdf5 100%);
-            border: 1px solid #bbf7d0;
-            color: var(--dark-bg);
+        .courses-eyebrow {
+            display: inline-block;
+            background: rgba(0, 200, 83, 0.14);
+            color: #008a38;
             font-size: 11px;
             font-weight: 800;
-            letter-spacing: 0.04em;
-            white-space: nowrap;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 6px 16px;
+            border-radius: 999px;
+            margin-bottom: 12px;
         }
 
-        .course-card.trending-card h3 {
-            font-size: 20px;
-            padding-right: 110px;
-            margin-bottom: 0;
-        }
-
-        .track-subtitle {
-            font-size: 14px;
-            color: #0f172a;
-            font-weight: 500;
-            margin-bottom: 14px;
-        }
-
-        .course-card.trending-card .nav-btn {
-            display: inline-block;
-            margin-top: auto;
-        }
-
-        .core-tracks-divider {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 16px;
+        .courses-header-box {
+            text-align: center;
             margin-bottom: 34px;
         }
 
-        .core-tracks-divider::before,
-        .core-tracks-divider::after {
-            content: "";
-            flex: 1;
-            height: 1px;
-            background: #e2e8f0;
+        #courses .section-title {
+            margin-bottom: 0;
         }
 
-        .core-tracks-divider span {
-            padding: 6px 18px;
+        .courses-carousel-shell {
+            position: relative;
+            padding: 0 26px;
+        }
+
+        .courses-nav-btn {
+            position: absolute;
+            top: 46%;
+            transform: translateY(-50%);
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            color: #0f172a;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+            z-index: 10;
+            transition: all 0.25s ease;
+        }
+
+        .courses-nav-btn:hover {
+            background: var(--primary-green);
+            color: #ffffff;
+            border-color: var(--primary-green);
+        }
+
+        .courses-nav-btn.prev-btn {
+            left: -8px;
+        }
+
+        .courses-nav-btn.next-btn {
+            right: -8px;
+        }
+
+        .courses-carousel .owl-stage {
+            display: flex;
+        }
+
+        .courses-carousel .owl-item {
+            display: flex;
+            padding: 8px 0 14px;
+        }
+
+        .pro-course-card {
+            background: #ffffff;
+            border-radius: 20px;
+            border: 1px solid #e2e8f0;
+            padding: 12px 12px 20px;
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .pro-course-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 36px rgba(15, 23, 42, 0.1);
+        }
+
+        .pro-course-card.trending-pro-card {
+            border: 2px solid var(--primary-green);
+            box-shadow: 0 12px 28px rgba(0, 200, 83, 0.13);
+        }
+
+        .pro-thumb {
+            width: 100%;
+            height: 215px;
+            border-radius: 14px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #0b132b;
+        }
+
+        .pro-thumb.thumb-ai {
+            background: linear-gradient(90deg, #105c4b 0%, #0b3c35 55%, #072223 100%);
+        }
+
+        .pro-thumb.thumb-fde {
+            background: linear-gradient(90deg, #09375a 0%, #092c4b 55%, #071b34 100%);
+        }
+
+        .pro-thumb.thumb-python {
+            background: linear-gradient(90deg, #0a2a54 0%, #0c2249 55%, #181845 100%);
+        }
+
+        .pro-thumb.thumb-mern {
+            background: linear-gradient(90deg, #072837 0%, #07222e 55%, #0b3032 100%);
+        }
+
+        .pro-thumb.thumb-java {
+            background: linear-gradient(90deg, #271007 0%, #301509 55%, #461f0c 100%);
+        }
+
+        .pro-thumb img {
+            width: 100%;
+            height: auto;
+            max-height: 100%;
+            object-fit: contain;
+            display: block;
+            -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%);
+            mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 86%, transparent 100%);
+            transition: transform 0.35s ease;
+        }
+
+        .pro-course-card:hover .pro-thumb img {
+            transform: scale(1.03);
+        }
+
+        .pro-rating-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+        .card-trending-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: #0f172a;
+            border: 1px solid rgba(0, 200, 83, 0.45);
+            color: #4ade80;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: 0.04em;
+            padding: 3px 10px;
             border-radius: 999px;
-            background: #f1f5f9;
-            color: #475569;
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.07em;
-            text-transform: uppercase;
             white-space: nowrap;
         }
 
-        @media (max-width: 576px) {
-            .trending-grid {
-                grid-template-columns: 1fr;
+        .pro-card-body {
+            padding: 16px 8px 4px;
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .pro-rating {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .pro-rating-stars {
+            color: #f59e0b;
+            letter-spacing: 1px;
+        }
+
+        .pro-card-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: #0f172a;
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .pro-card-desc {
+            font-size: 13.5px;
+            color: #0f172a;
+            line-height: 1.5;
+            margin-bottom: 18px;
+            flex: 1;
+        }
+
+        .pro-enroll-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: var(--primary-green);
+            color: #ffffff;
+            font-size: 13.5px;
+            font-weight: 700;
+            padding: 10px 20px;
+            border-radius: 999px;
+            text-decoration: none;
+            align-self: flex-start;
+            box-shadow: 0 6px 16px rgba(0, 200, 83, 0.25);
+            transition: all 0.25s ease;
+        }
+
+        .pro-enroll-btn:hover {
+            background: var(--primary-hover);
+            transform: translateY(-2px);
+        }
+
+        .courses-carousel .owl-dots {
+            margin-top: 14px !important;
+            text-align: center;
+        }
+
+        .courses-carousel .owl-dot span {
+            width: 8px !important;
+            height: 8px !important;
+            background: #cbd5e1 !important;
+            transition: all 0.3s ease !important;
+        }
+
+        .courses-carousel .owl-dot.active span {
+            width: 24px !important;
+            background: var(--primary-green) !important;
+        }
+
+        .courses-all-wrap {
+            text-align: center;
+            margin-top: 18px;
+        }
+
+        .courses-all-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #ffffff;
+            color: #008a38;
+            border: 1.5px solid var(--primary-green);
+            padding: 10px 24px;
+            border-radius: 999px;
+            font-size: 13.5px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .courses-all-btn:hover {
+            background: var(--primary-green);
+            color: #ffffff;
+        }
+
+        .courses-all-grid {
+            display: none;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 20px;
+            margin-top: 26px;
+        }
+
+        .courses-all-grid.is-open {
+            display: grid;
+        }
+
+        @media (max-width: 768px) {
+            .pro-thumb {
+                height: 185px;
             }
 
-            .course-card.trending-card {
-                padding: 28px 22px 24px;
+            .courses-showcase-wrap {
+                padding: 34px 16px 30px;
+                border-radius: 22px;
             }
 
-            .trending-badge {
-                position: static;
-                display: inline-block;
-                margin-bottom: 12px;
+            .courses-carousel-shell {
+                padding: 0 6px;
             }
 
-            .course-card.trending-card h3 {
-                padding-right: 0;
+            .courses-nav-btn {
+                display: none;
             }
         }
 
@@ -1436,7 +1605,8 @@
                     <div>
                         <span class="hero-track-badge">Track 01 of 03 &bull; Full Stack Development</span>
                         <h1 class="hero-title">Full Stack <span>Development</span></h1>
-                        <p class="hero-subtitle">Master Python, MERN, or Java end-to-end with Developer Trainers, 1:3 batch limit, and R&amp;D product building.</p>
+                        <p class="hero-subtitle">Master Python, MERN, or Java end-to-end with Developer Trainers, 1:3
+                            batch limit, and R&amp;D product building.</p>
                         <a href="#register" class="hero-btn">Start Program &rarr;</a>
                     </div>
                     <div class="hero-highlight-card">
@@ -1465,7 +1635,8 @@
                     <div>
                         <span class="hero-track-badge">Track 02 of 03 &bull; AI Engineer</span>
                         <h2 class="hero-title">AI <span>Engineer</span></h2>
-                        <p class="hero-subtitle">Turn new ideas into live AI systems. Master Python, Machine Learning, LLMs, RAG, and AI Agents.</p>
+                        <p class="hero-subtitle">Turn new ideas into live AI systems. Master Python, Machine Learning,
+                            LLMs, RAG, and AI Agents.</p>
                         <a href="ai-engineering.php" class="hero-btn">Explore AI Engineering &rarr;</a>
                     </div>
                     <div class="hero-highlight-card">
@@ -1494,7 +1665,8 @@
                     <div>
                         <span class="hero-track-badge">Track 03 of 03 &bull; Forward Deployed Engineer</span>
                         <h2 class="hero-title">Forward Deployed <span>Engineer</span></h2>
-                        <p class="hero-subtitle">Learn full-stack engineering, AI-powered development, and client collaboration from initial discussions to live production deployment.</p>
+                        <p class="hero-subtitle">Learn full-stack engineering, AI-powered development, and client
+                            collaboration from initial discussions to live production deployment.</p>
                         <a href="forward-deployed-engineering.php" class="hero-btn">Explore FDE Program &rarr;</a>
                     </div>
                     <div class="hero-highlight-card">
@@ -1529,13 +1701,15 @@
 
             <p>
                 We are a tech training institute focused on empowering learners with real-world engineering skills. Our
-                team of industry practitioners is dedicated to guiding students from foundational coding to career readiness.
+                team of industry practitioners is dedicated to guiding students from foundational coding to career
+                readiness.
             </p>
 
             <p>
                 We offer industry-aligned programs across <strong>Full Stack Development</strong>,
                 <strong>AI Engineering</strong>, and <strong>Forward Deployed Engineering</strong>
-                with real client engagement. Through hands-on coding, R&amp;D projects, and 1:3 developer-trainer mentorship,
+                with real client engagement. Through hands-on coding, R&amp;D projects, and 1:3 developer-trainer
+                mentorship,
                 we prepare students to build and ship production software from Day 1.
             </p>
 
@@ -1577,104 +1751,137 @@
 
     <!-- Courses -->
     <section class="section-padding" id="courses">
-        <h2 class="section-title">Career <span>Track Programs</span></h2>
-
-        <div class="trending-eyebrow-wrap">
-            <span class="trending-eyebrow">&#128293; TRENDING COURSES &bull; HIGH DEMAND</span>
-        </div>
-
-        <div class="trending-grid">
-            <div class="course-card trending-card">
-                <div>
-                    <span class="trending-badge">&#128293; TRENDING</span>
-                    <div class="track-header-row">
-                        <div class="track-icon-badge"><i class="fas fa-brain"></i></div>
-                        <h3>AI Engineering</h3>
-                    </div>
-                    <p class="track-desc">Turn new ideas into live 0-to-1 AI products and production LLM agent pipelines.</p>
-                    <div class="track-tech-pills">
-                        <span>Python</span>
-                        <span>LLMs &amp; RAG</span>
-                        <span>AI Agents</span>
-                        <span>MLOps</span>
-                    </div>
-                </div>
-                <a href="ai-engineering.php" class="nav-btn">Enroll Now &rarr;</a>
+        <div class="courses-showcase-wrap">
+            <div class="courses-header-box">
+                <span class="courses-eyebrow">Career Tracks</span>
+                <h2 class="section-title">Career <span>Track Programs</span></h2>
             </div>
 
-            <div class="course-card trending-card">
-                <div>
-                    <span class="trending-badge">&#128293; TRENDING</span>
-                    <div class="track-header-row">
-                        <div class="track-icon-badge"><i class="fas fa-rocket"></i></div>
-                        <h3>Forward Deployed Engineering</h3>
+            <div class="courses-carousel-shell" id="coursesCarouselShell">
+                <button type="button" class="courses-nav-btn prev-btn" id="coursesPrevBtn"
+                    aria-label="Previous program">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button type="button" class="courses-nav-btn next-btn" id="coursesNextBtn" aria-label="Next program">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <div class="owl-carousel owl-theme courses-carousel">
+                    <!-- Card 1: AI Engineering -->
+                    <div class="item">
+                        <div class="pro-course-card trending-pro-card">
+                            <div class="pro-thumb thumb-ai">
+                                <img src="assets/media/courses/track-ai-engineering.webp" alt="AI Engineering"
+                                    loading="lazy">
+                            </div>
+                            <div class="pro-card-body">
+                                <div class="pro-rating-row">
+                                    <div class="pro-rating"><span
+                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                        <span>4.9/5</span>
+                                    </div>
+                                    <span class="card-trending-badge">&#128293; TRENDING</span>
+                                </div>
+                                <h3 class="pro-card-title">AI Engineering</h3>
+                                <p class="pro-card-desc">Turn new ideas into live 0-to-1 AI &amp; LLM agent systems.</p>
+                                <a href="ai-engineering.php" class="pro-enroll-btn">Enroll Now &rarr;</a>
+                            </div>
+                        </div>
                     </div>
-                    <p class="track-desc">Architect and ship custom full-stack &amp; AI systems through real client engagement.</p>
-                    <div class="track-tech-pills">
-                        <span>Full-Stack</span>
-                        <span>AI Integration</span>
-                        <span>Client Immersion</span>
-                        <span>Cloud Prod</span>
+
+                    <!-- Card 2: Forward Deployed Engineering -->
+                    <div class="item">
+                        <div class="pro-course-card trending-pro-card">
+                            <div class="pro-thumb thumb-fde">
+                                <img src="assets/media/courses/track-fde.webp" alt="Forward Deployed Engineer"
+                                    loading="lazy">
+                            </div>
+                            <div class="pro-card-body">
+                                <div class="pro-rating-row">
+                                    <div class="pro-rating"><span
+                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                        <span>4.9/5</span>
+                                    </div>
+                                    <span class="card-trending-badge">&#128293; TRENDING</span>
+                                </div>
+                                <h3 class="pro-card-title">Forward Deployed Engineer</h3>
+                                <p class="pro-card-desc">Build &amp; deploy custom AI solutions with real clients.</p>
+                                <a href="forward-deployed-engineering.php" class="pro-enroll-btn">Enroll Now &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Python Fullstack -->
+                    <div class="item">
+                        <div class="pro-course-card">
+                            <div class="pro-thumb thumb-python">
+                                <img src="assets/media/courses/track-python-fullstack.webp" alt="Python Fullstack"
+                                    loading="lazy">
+                            </div>
+                            <div class="pro-card-body">
+                                <div class="pro-rating-row">
+                                    <div class="pro-rating"><span
+                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                        <span>4.9/5</span>
+                                    </div>
+                                </div>
+                                <h3 class="pro-card-title">Python Fullstack</h3>
+                                <p class="pro-card-desc">Master scalable web backends, REST APIs &amp; React UI.</p>
+                                <a href="python.php" class="pro-enroll-btn">Enroll Now &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: MERN Fullstack -->
+                    <div class="item">
+                        <div class="pro-course-card">
+                            <div class="pro-thumb thumb-mern">
+                                <img src="assets/media/courses/track-mern-fullstack.webp" alt="MERN Fullstack"
+                                    loading="lazy">
+                            </div>
+                            <div class="pro-card-body">
+                                <div class="pro-rating-row">
+                                    <div class="pro-rating"><span
+                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                        <span>4.9/5</span>
+                                    </div>
+                                </div>
+                                <h3 class="pro-card-title">MERN Fullstack</h3>
+                                <p class="pro-card-desc">End-to-end modern JavaScript web engineering.</p>
+                                <a href="mern.php" class="pro-enroll-btn">Enroll Now &rarr;</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Java FullStack -->
+                    <div class="item">
+                        <div class="pro-course-card">
+                            <div class="pro-thumb thumb-java">
+                                <img src="assets/media/courses/track-java-fullstack.webp" alt="Java FullStack"
+                                    loading="lazy">
+                            </div>
+                            <div class="pro-card-body">
+                                <div class="pro-rating-row">
+                                    <div class="pro-rating"><span
+                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                                        <span>4.9/5</span>
+                                    </div>
+                                </div>
+                                <h3 class="pro-card-title">Java FullStack</h3>
+                                <p class="pro-card-desc">Architect enterprise Spring Boot APIs &amp; microservices.</p>
+                                <a href="java.php" class="pro-enroll-btn">Enroll Now &rarr;</a>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <a href="forward-deployed-engineering.php" class="nav-btn">Enroll Now &rarr;</a>
             </div>
-        </div>
 
-        <div class="core-tracks-divider">
-            <span>CORE FULL-STACK PROGRAMS</span>
-        </div>
+            <div class="courses-all-grid" id="coursesAllGrid"></div>
 
-        <div class="course-grid">
-            <div class="course-card">
-                <div>
-                    <div class="track-header-row">
-                        <div class="track-icon-badge"><i class="fab fa-python"></i></div>
-                        <h3>Python Fullstack Development</h3>
-                    </div>
-                    <p class="track-desc">Build scalable web backends, REST APIs, and modern interactive frontends with Python.</p>
-                    <div class="track-tech-pills">
-                        <span>Python</span>
-                        <span>Django / FastAPI</span>
-                        <span>React</span>
-                        <span>MySQL</span>
-                    </div>
-                </div>
-                <a href="python.php" class="nav-btn">Enroll Now &rarr;</a>
-            </div>
-
-            <div class="course-card">
-                <div>
-                    <div class="track-header-row">
-                        <div class="track-icon-badge"><i class="fab fa-react"></i></div>
-                        <h3>MERN Fullstack Development</h3>
-                    </div>
-                    <p class="track-desc">Master end-to-end modern JavaScript web engineering from database to React UI.</p>
-                    <div class="track-tech-pills">
-                        <span>MongoDB</span>
-                        <span>Express.js</span>
-                        <span>React</span>
-                        <span>Node.js</span>
-                    </div>
-                </div>
-                <a href="mern.php" class="nav-btn">Enroll Now &rarr;</a>
-            </div>
-
-            <div class="course-card">
-                <div>
-                    <div class="track-header-row">
-                        <div class="track-icon-badge"><i class="fab fa-java"></i></div>
-                        <h3>Java FullStack Development</h3>
-                    </div>
-                    <p class="track-desc">Engineer enterprise-grade backends, APIs, and cloud microservices with Java.</p>
-                    <div class="track-tech-pills">
-                        <span>Core Java</span>
-                        <span>Spring Boot</span>
-                        <span>React</span>
-                        <span>Microservices</span>
-                    </div>
-                </div>
-                <a href="java.php" class="nav-btn">Enroll Now &rarr;</a>
+            <div class="courses-all-wrap">
+                <button type="button" class="courses-all-btn" id="toggleAllCoursesBtn">
+                    View All 5 Programs &rarr;
+                </button>
             </div>
         </div>
     </section>
@@ -2113,10 +2320,12 @@
             <p style="margin-top: 22px; font-size: 13px; color: #ffffff; line-height: 1.7;">
                 <strong>CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED</strong><br>
                 T.S.NO: 1313 /A2, 9C/6-1 BARATHI NAGAR, Kumbakonam, Kumbakonam, Thanjavur- 612001, Tamil Nadu<br>
-                Email: <a href="mailto:jagath@coderead.in" style="color: #00c853; text-decoration: none;">jagath@coderead.in</a> |
+                Email: <a href="mailto:jagath@coderead.in"
+                    style="color: #00c853; text-decoration: none;">jagath@coderead.in</a> |
                 Phone: <a href="tel:+919344701545" style="color: #00c853; text-decoration: none;">+91 9344701545</a>
             </p>
-            <p style="margin-top: 18px; font-size: 14px; color: #ffffff;">&copy; 2026 CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED. All Rights Reserved.</p>
+            <p style="margin-top: 18px; font-size: 14px; color: #ffffff;">&copy; 2026 CODEREAD SOFTWARE TRAINING ACADEMY
+                PRIVATE LIMITED. All Rights Reserved.</p>
         </div>
     </footer>
 
@@ -2201,6 +2410,54 @@
                 autoplayTimeout: 3500,
                 autoplayHoverPause: true,
                 smartSpeed: 700
+            });
+
+            var $coursesCarousel = $(".courses-carousel").owlCarousel({
+                loop: true,
+                startPosition: 0,
+                margin: 22,
+                nav: false,
+                dots: true,
+                autoplay: true,
+                autoplayTimeout: 3000,
+                autoplayHoverPause: true,
+                smartSpeed: 650,
+                responsive: {
+                    0: { items: 1 },
+                    600: { items: 2 },
+                    992: { items: 3 },
+                    1200: { items: 3 }
+                }
+            });
+
+            $("#coursesPrevBtn").click(function () {
+                $coursesCarousel.trigger("prev.owl.carousel");
+            });
+
+            $("#coursesNextBtn").click(function () {
+                $coursesCarousel.trigger("next.owl.carousel");
+            });
+
+            var gridBuilt = false;
+            $("#toggleAllCoursesBtn").click(function () {
+                var $grid = $("#coursesAllGrid");
+                var $shell = $("#coursesCarouselShell");
+                if (!gridBuilt) {
+                    $(".courses-carousel .owl-item:not(.cloned) .pro-course-card").each(function () {
+                        $grid.append($(this).clone());
+                    });
+                    gridBuilt = true;
+                }
+                if ($grid.hasClass("is-open")) {
+                    $grid.removeClass("is-open");
+                    $shell.show();
+                    $coursesCarousel.trigger("to.owl.carousel", [0, 300, true]);
+                    $(this).html("View All 5 Programs &rarr;");
+                } else {
+                    $shell.hide();
+                    $grid.addClass("is-open");
+                    $(this).html("Back to Carousel &uarr;");
+                }
             });
         });
     </script>
