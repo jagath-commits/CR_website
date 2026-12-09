@@ -1,0 +1,38 @@
+# Large backup & archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.bak
+*.sql
+
+# Sensitive configuration & credentials
+conn.php
+razorpay_config.php
+.env
+.env.*
+
+# Logs
+error_log
+*.log
+razorpay_redirect_log.txt
+
+# Server / hosting directories
+.well-known/
+cgi-bin/
+
+# Composer dependencies (managed via Razorpay_PHP/composer.json)
+Razorpay_PHP/vendor/
+vendor/
+
+# Accidental / leftover backup copies in root
+java.phpAI Powered*
+mern.phpAI Powered*
+*._
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

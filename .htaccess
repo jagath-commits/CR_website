@@ -1,0 +1,12 @@
+RewriteEngine On
+
+# 1️⃣ Redirect training.php to /training (hide extension)
+RewriteCond %{HTTP_HOST} ^(www\.)?coderead\.in$ [NC]
+RewriteCond %{THE_REQUEST} \s/training\.php[\s?] [NC]
+RewriteRule ^training\.php$ /training [R=301,L]
+
+# 2️⃣ Load training.php when /training is requested
+RewriteCond %{HTTP_HOST} ^(www\.)?coderead\.in$ [NC]
+RewriteRule ^training/?$ training.php [L]
+
+
