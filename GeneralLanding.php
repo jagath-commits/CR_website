@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+<?php include __DIR__ . '/includes/gtm-head.php'; ?>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coderead Academy | Modern Tech Career Programs</title>
@@ -1749,6 +1750,7 @@
 </head>
 
 <body>
+<?php include __DIR__ . '/includes/gtm-body.php'; ?>
 
     <nav>
         <div class="logo">
@@ -2617,6 +2619,10 @@
                 <a href="https://m.youtube.com/@codereadacademy"><i class="fab fa-youtube"></i></a>
                 <a href="https://www.instagram.com/coderead.academy/?igsh=MXQ4c2xhNmVnaGI1ZQ%3D%3D"><i
                         class="fab fa-instagram"></i></a>
+            </div>
+            <div style="margin-top: 20px; font-size: 13px;">
+                <a href="terms-conditions.php" style="color: inherit; text-decoration: none; opacity: 0.8; margin: 0 10px;">Terms &amp; Conditions</a> |
+                <a href="privacy-policy.php" style="color: inherit; text-decoration: none; opacity: 0.8; margin: 0 10px;">Privacy Policy</a>
             </div>
             <p style="margin-top: 20px; font-size: 13px; opacity: 0.6;">&copy;
                 2025 Coderead Academy. Made with in IBSS

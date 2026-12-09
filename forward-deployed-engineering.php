@@ -5,6 +5,7 @@
 
 
 <head>
+<?php include __DIR__ . '/includes/gtm-head.php'; ?>
 
     <meta charset="UTF-8">
 
@@ -3420,6 +3421,7 @@
 
 
 <body>
+<?php include __DIR__ . '/includes/gtm-body.php'; ?>
 
 
 
@@ -4711,6 +4713,9 @@
                     data: form.serialize(),
                     success: function(response) {
                         if (response.trim() == "success") {
+                            if (window.trackLeadConversion) {
+                                window.trackLeadConversion('lead_submit', { course: 'forward_deployed_engineering' });
+                            }
                             form[0].reset();
                             messageBox.html("Success! Our team will contact you shortly with the Forward Deployed Engineering syllabus.");
 

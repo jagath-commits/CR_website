@@ -18,6 +18,7 @@ src="https://www.facebook.com/tr?id=1021222253253876&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
 <head>
+<?php include __DIR__ . '/includes/gtm-head.php'; ?>
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
@@ -127,6 +128,7 @@ src="https://www.facebook.com/tr?id=1021222253253876&ev=PageView&noscript=1"
 </head>
 
 <body class="custom-cursor locked">
+<?php include __DIR__ . '/includes/gtm-body.php'; ?>
 
   <!-- cursor style  -->
   <div class="custom-cursor__cursor"></div>
@@ -510,7 +512,10 @@ src="https://www.facebook.com/tr?id=1021222253253876&ev=PageView&noscript=1"
         </div>
       </div>
       <div class="copyright_row">
-        <p>&copy;2026 CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED All Rights Reserved. <a href="https://www.impressbss.com/" target="_blank"
+        <p>&copy;2026 CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED All Rights Reserved. |
+          <a href="terms-conditions.php">Terms &amp; Conditions</a> |
+          <a href="privacy-policy.php">Privacy Policy</a> |
+          <a href="https://www.impressbss.com/" target="_blank"
             rel="noopener noreferrer">
             Designed by <span style="color: red;">IBSS</span>
           </a></p>
@@ -598,6 +603,18 @@ src="https://www.facebook.com/tr?id=1021222253253876&ev=PageView&noscript=1"
 
   <!-- Site Scripts -->
   <script src="assets/js/app.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      var signupForm = document.getElementById('signupForm');
+      if (signupForm) {
+        signupForm.addEventListener('submit', function () {
+          if (window.trackLeadConversion) {
+            window.trackLeadConversion('lead_submit', { form: 'ads_signup' });
+          }
+        });
+      }
+    });
+  </script>
 </body>
 
 

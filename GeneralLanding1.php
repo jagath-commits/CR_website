@@ -5,6 +5,7 @@
 
 
 <head>
+<?php include __DIR__ . '/includes/gtm-head.php'; ?>
 
     <meta charset="UTF-8">
 
@@ -3424,6 +3425,7 @@
 
 
 <body>
+<?php include __DIR__ . '/includes/gtm-body.php'; ?>
 
 
 
@@ -4819,6 +4821,11 @@
 
             </div>
 
+            <div style="margin-top: 20px; font-size: 13px;">
+                <a href="terms-conditions.php" style="color: inherit; text-decoration: none; opacity: 0.8; margin: 0 10px;">Terms &amp; Conditions</a> |
+                <a href="privacy-policy.php" style="color: inherit; text-decoration: none; opacity: 0.8; margin: 0 10px;">Privacy Policy</a>
+            </div>
+
             <p style="margin-top: 20px; font-size: 13px; opacity: 0.6;">&copy;
 
                 2025 Coderead Academy. Made with in IBSS
@@ -4867,6 +4874,10 @@ $(document).ready(function() {
             data: form.serialize(),
             success: function(response) {
                 if (response.trim() == "success") {
+                    if (window.trackLeadConversion) {
+                        window.trackLeadConversion('lead_submit', { course: 'general_landing', pdf_type: selectedType });
+                        window.trackLeadConversion('syllabus_download', { course: 'general_landing', pdf_type: selectedType });
+                    }
                     form[0].reset();
                     messageBox.html("Success! Your download is starting...");
 
