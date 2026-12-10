@@ -20,8 +20,11 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <p><strong>Language:</strong> $language</p>
     <p><strong>Interest:</strong> $interest</p>
     ";
-    $headers = "From: $email\r\n";
-    $headers .= "Reply-To: $email\r\n";
+    $headers = "From: Coderead Academy <noreply@coderead.in>\r\n";
+    if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
+        $headers .= "Reply-To: $email\r\n";
+    }
+    $headers .= "MIME-Version: 1.0\r\n";
     $headers .= "Content-Type: text/html; charset=UTF-8\r\n";
 
     // Send mail and show message
