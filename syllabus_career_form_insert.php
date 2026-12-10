@@ -29,14 +29,16 @@ if ($stmt->execute()) {
           . "<p><strong>Profile:</strong> {$safeProf}</p>"
           . "<p><strong>Graduation Year:</strong> {$safeGrad}</p>";
 
-    $headers = "From: Coderead Academy <noreply@coderead.in>\r\n";
+    $headers = "From: Coderead Academy <info@coderead.in>\r\n";
     if (filter_var($email, FILTER_VALIDATE_EMAIL)) {
         $headers .= "Reply-To: {$email}\r\n";
     }
     $headers .= "MIME-Version: 1.0\r\n";
     $headers .= "Content-Type: text/html; charset=UTF-8\r\n";
 
-    @mail($to, $subject, $body, $headers);
+    if (!@mail($to, $subject, $body, $headers, "-finfo@coderead.in")) {
+        error_log("Career form email failed to send to {$to}");
+    }
     echo "success";
 } else {
     echo "error";
