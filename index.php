@@ -566,11 +566,17 @@
 
         .courses-carousel .owl-stage {
             display: flex;
+            align-items: stretch;
         }
 
         .courses-carousel .owl-item {
             display: flex;
             padding: 8px 0 14px;
+        }
+
+        .courses-carousel .owl-item .item {
+            display: flex;
+            width: 100%;
         }
 
         .pro-course-card {
@@ -579,6 +585,8 @@
             border: 1px solid #e2e8f0;
             padding: 12px 12px 20px;
             width: 100%;
+            height: 100%;
+            box-sizing: border-box;
             display: flex;
             flex-direction: column;
             justify-content: space-between;
@@ -646,8 +654,9 @@
         .pro-rating-row {
             display: flex;
             align-items: center;
-            justify-content: space-between;
+            justify-content: flex-end;
             gap: 8px;
+            min-height: 24px;
             margin-bottom: 8px;
         }
 
@@ -655,9 +664,9 @@
             display: inline-flex;
             align-items: center;
             gap: 4px;
-            background: #0f172a;
-            border: 1px solid rgba(0, 200, 83, 0.45);
-            color: #4ade80;
+            background: rgba(0, 200, 83, 0.14);
+            border: 1px solid var(--primary-green);
+            color: #008a38;
             font-size: 10px;
             font-weight: 800;
             letter-spacing: 0.04em;
@@ -771,8 +780,14 @@
         .courses-all-grid {
             display: none;
             grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            align-items: stretch;
             gap: 20px;
             margin-top: 26px;
+        }
+
+        .courses-all-grid .item {
+            display: flex;
+            width: 100%;
         }
 
         .courses-all-grid.is-open {
@@ -1778,10 +1793,6 @@
                             </div>
                             <div class="pro-card-body">
                                 <div class="pro-rating-row">
-                                    <div class="pro-rating"><span
-                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                                        <span>4.9/5</span>
-                                    </div>
                                     <span class="card-trending-badge">&#128293; TRENDING</span>
                                 </div>
                                 <h3 class="pro-card-title">AI Engineering</h3>
@@ -1800,10 +1811,6 @@
                             </div>
                             <div class="pro-card-body">
                                 <div class="pro-rating-row">
-                                    <div class="pro-rating"><span
-                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                                        <span>4.9/5</span>
-                                    </div>
                                     <span class="card-trending-badge">&#128293; TRENDING</span>
                                 </div>
                                 <h3 class="pro-card-title">Forward Deployed Engineer</h3>
@@ -1821,12 +1828,7 @@
                                     loading="lazy">
                             </div>
                             <div class="pro-card-body">
-                                <div class="pro-rating-row">
-                                    <div class="pro-rating"><span
-                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                                        <span>4.9/5</span>
-                                    </div>
-                                </div>
+                                <div class="pro-rating-row"></div>
                                 <h3 class="pro-card-title">Python Fullstack</h3>
                                 <p class="pro-card-desc">Master scalable web backends, REST APIs &amp; React UI.</p>
                                 <a href="python.php" class="pro-enroll-btn">Enroll Now &rarr;</a>
@@ -1842,12 +1844,7 @@
                                     loading="lazy">
                             </div>
                             <div class="pro-card-body">
-                                <div class="pro-rating-row">
-                                    <div class="pro-rating"><span
-                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                                        <span>4.9/5</span>
-                                    </div>
-                                </div>
+                                <div class="pro-rating-row"></div>
                                 <h3 class="pro-card-title">MERN Fullstack</h3>
                                 <p class="pro-card-desc">End-to-end modern JavaScript web engineering.</p>
                                 <a href="mern.php" class="pro-enroll-btn">Enroll Now &rarr;</a>
@@ -1863,12 +1860,7 @@
                                     loading="lazy">
                             </div>
                             <div class="pro-card-body">
-                                <div class="pro-rating-row">
-                                    <div class="pro-rating"><span
-                                            class="pro-rating-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-                                        <span>4.9/5</span>
-                                    </div>
-                                </div>
+                                <div class="pro-rating-row"></div>
                                 <h3 class="pro-card-title">Java FullStack</h3>
                                 <p class="pro-card-desc">Architect enterprise Spring Boot APIs &amp; microservices.</p>
                                 <a href="java.php" class="pro-enroll-btn">Enroll Now &rarr;</a>
@@ -2260,6 +2252,8 @@
                     <input type="tel" placeholder="Contact Number">
                     <select>
                         <option>Choose Course</option>
+                        <option>AI Engineering</option>
+                        <option>Forward Deployed Engineering</option>
                         <option>Python</option>
                         <option>MERN Stack</option>
                         <option>Java</option>
@@ -2322,9 +2316,9 @@
             <p style="margin-top: 22px; font-size: 13px; color: #ffffff; line-height: 1.7;">
                 <strong>CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED</strong><br>
                 T.S.NO: 1313 /A2, 9C/6-1 BARATHI NAGAR, Kumbakonam, Kumbakonam, Thanjavur- 612001, Tamil Nadu<br>
-                Email: <a href="mailto:jagath@coderead.in"
-                    style="color: #00c853; text-decoration: none;">jagath@coderead.in</a> |
-                Phone: <a href="tel:+919344701545" style="color: #00c853; text-decoration: none;">+91 9344701545</a>
+                Email: <a href="mailto:mohamedyaseen@coderead.in"
+                    style="color: #00c853; text-decoration: none;">mohamedyaseen@coderead.in</a> |
+                Phone: <a href="tel:+918220177221" style="color: #00c853; text-decoration: none;">+91 8220177221</a>
             </p>
             <p style="margin-top: 18px; font-size: 14px; color: #ffffff;">&copy; 2026 CODEREAD SOFTWARE TRAINING ACADEMY
                 PRIVATE LIMITED. All Rights Reserved.</p>

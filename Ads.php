@@ -478,9 +478,9 @@ src="https://www.facebook.com/tr?id=1021222253253876&ev=PageView&noscript=1"
                 <ul class="unstyled list">
                   <li class="mb-16"><i class="fal fa-building"></i>CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED</li>
                   <li class="mb-16"><i class="fal fa-map-marker-alt"></i>T.S.NO: 1313 /A2, 9C/6-1 BARATHI NAGAR, Kumbakonam, Kumbakonam, Thanjavur- 612001, Tamil Nadu</li>
-                  <li class="mb-16"><a href="mailto:jagath@coderead.in"><i
-                        class="fal fa-envelope"></i>jagath@coderead.in</a></li>
-                  <li><a href="tel:+919344701545"><i class="fal fa-phone-alt"></i>+91 9344701545</a></li>
+                  <li class="mb-16"><a href="mailto:mohamedyaseen@coderead.in"><i
+                        class="fal fa-envelope"></i>mohamedyaseen@coderead.in</a></li>
+                  <li><a href="tel:+918220177221"><i class="fal fa-phone-alt"></i>+91 8220177221</a></li>
                 </ul>
                 <br>
                 <ul class="unstyled social_icons_list">
@@ -535,11 +535,11 @@ src="https://www.facebook.com/tr?id=1021222253253876&ev=PageView&noscript=1"
       <ul class="mobile-nav__contact list-unstyled">
         <li>
           <i class="fas fa-envelope"></i>
-          <a href="mailto:jagath@coderead.in">jagath@coderead.in</a>
+          <a href="mailto:mohamedyaseen@coderead.in">mohamedyaseen@coderead.in</a>
         </li>
         <li>
           <i class="fa fa-phone-alt"></i>
-          <a href="tel:+919344701545">+91 9344701545</a>
+          <a href="tel:+918220177221">+91 8220177221</a>
         </li>
       </ul>
       <div class="mobile-nav__social">

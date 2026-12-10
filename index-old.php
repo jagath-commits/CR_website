@@ -563,7 +563,7 @@
             <h2 class="mb-8 color-white">Ask Any Questions <br><span class="fm-sec">You Want!</span></h2>
             <p class="mb-16 color-white">Contact on this number for any Questions!</p>
             <div class="mx-auto">
-                <a href="tel:+919344701545" class="h5 phone_number">+91 9344701545</a>
+                <a href="tel:+918220177221" class="h5 phone_number">+91 8220177221</a>
             </div>
             <div class="icons">
                 <img src="assets/media/shapes/dots-1.png" alt="" class="element-1">

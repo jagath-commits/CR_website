@@ -3654,7 +3654,7 @@
                             </select>
                         </div>
 
-                        <button type="submit" class="apply-submit-btn">Apply Now <i class="fas fa-arrow-right"
+                        <button type="submit" class="apply-submit-btn">Book a Demo <i class="fas fa-arrow-right"
                                 style="margin-left:6px"></i></button>
 
                         <p id="formMessage"></p>

@@ -69,19 +69,19 @@
                             </div>
                         </div>
                         <div class="col-lg-4">
-                            <a href="tel:+919344701545" class="contact_link_block mb-48 mb-lg-0">
+                            <a href="tel:+918220177221" class="contact_link_block mb-48 mb-lg-0">
                                 <div class="icon">
                                     <i class="fal fa-phone-alt"></i>
                                 </div>
-                                <span class="h6">+91 9344701545</span>
+                                <span class="h6">+91 8220177221</span>
                             </a>
                         </div>
                         <div class="col-lg-4">
-                            <a href="mailto:jagath@coderead.in" class="contact_link_block">
+                            <a href="mailto:mohamedyaseen@coderead.in" class="contact_link_block">
                                 <div class="icon">
                                     <i class="fal fa-envelope"></i>
                                 </div>
-                                <span class="h6">jagath@coderead.in</span>
+                                <span class="h6">mohamedyaseen@coderead.in</span>
                             </a>
                         </div>
                     </div>

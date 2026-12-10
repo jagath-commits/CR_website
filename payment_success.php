@@ -380,7 +380,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
 
         <p style="font-size: 12px; color: #64748b; margin-top: 14px;">
-            CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED &bull; jagath@coderead.in &bull; +91 9344701545
+            CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED &bull; mohamedyaseen@coderead.in &bull; +91 8220177221
         </p>
 
         <!-- CTA Button -->

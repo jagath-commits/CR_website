@@ -9,7 +9,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $interest = htmlspecialchars($_POST['interest']);
 
     // Email setup
-    $to = "jagath@coderead.in";
+    $to = "mohamedyaseen@coderead.in";
     $subject = "New Form Submission from $name";
     $message = "
     <h3>New Signup Form Submission</h3>

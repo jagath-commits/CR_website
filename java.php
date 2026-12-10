@@ -3646,7 +3646,7 @@
                             </select>
                         </div>
 
-                        <button type="submit" class="apply-submit-btn">Apply Now <i class="fas fa-arrow-right"
+                        <button type="submit" class="apply-submit-btn">Book a Demo <i class="fas fa-arrow-right"
                                 style="margin-left:6px"></i></button>
 
                         <p id="formMessage"></p>
@@ -4683,8 +4683,8 @@
             <p style="margin-top: 12px; font-size: 13px; color: #0f172a; line-height: 1.7;">
                 <strong>CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED</strong><br>
                 T.S.NO: 1313 /A2, 9C/6-1 BARATHI NAGAR, Kumbakonam, Kumbakonam, Thanjavur- 612001, Tamil Nadu<br>
-                Email: <a href="mailto:jagath@coderead.in" style="color: #16a34a; font-weight: 600; text-decoration: none;">jagath@coderead.in</a> |
-                Phone: <a href="tel:+919344701545" style="color: #16a34a; font-weight: 600; text-decoration: none;">+91 9344701545</a>
+                Email: <a href="mailto:mohamedyaseen@coderead.in" style="color: #16a34a; font-weight: 600; text-decoration: none;">mohamedyaseen@coderead.in</a> |
+                Phone: <a href="tel:+918220177221" style="color: #16a34a; font-weight: 600; text-decoration: none;">+91 8220177221</a>
             </p>
             <p style="margin-top: 14px; font-size: 13px; color: #0f172a;">&copy; 2026 CODEREAD SOFTWARE TRAINING ACADEMY PRIVATE LIMITED. All Rights Reserved.</p>
 
